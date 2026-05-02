@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Google Calendar Groups",
+  "version": "1.0",
+  "description": "Group your Google Calendar calendars and toggle visibility by group.",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://calendar.google.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://calendar.google.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Calendar Groups"
+  }
+}

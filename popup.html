@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 280px;
+      font-family: 'Google Sans', Roboto, Arial, sans-serif;
+      background: #fff;
+      color: #1f1f1f;
+    }
+    .header {
+      padding: 16px 16px 12px;
+      border-bottom: 1px solid #e8eaed;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .header svg { flex-shrink: 0; }
+    .header-text h1 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #1f1f1f;
+    }
+    .header-text p {
+      font-size: 11px;
+      color: #80868b;
+      margin-top: 1px;
+    }
+    .section { padding: 12px 16px; }
+    .section-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: #80868b;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+    .group-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-bottom: 4px;
+      background: #f8f9fa;
+    }
+    .group-name {
+      font-size: 13px;
+      font-weight: 500;
+      color: #1f1f1f;
+    }
+    .group-count {
+      font-size: 11px;
+      color: #80868b;
+      margin-top: 1px;
+    }
+    .empty {
+      font-size: 13px;
+      color: #80868b;
+      text-align: center;
+      padding: 16px 0;
+    }
+    .create-btn {
+      width: 100%;
+      padding: 10px;
+      background: #1a73e8;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 13px;
+      font-family: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      margin-top: 4px;
+      transition: background 0.15s;
+    }
+    .create-btn:hover { background: #1765cc; }
+    .footer {
+      padding: 8px 16px 14px;
+      font-size: 11px;
+      color: #80868b;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="3" width="18" height="18" rx="3" stroke="#1a73e8" stroke-width="1.5"/>
+      <path d="M3 9h18" stroke="#1a73e8" stroke-width="1.5"/>
+      <path d="M9 3v6" stroke="#1a73e8" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M15 3v6" stroke="#1a73e8" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M7 14h4M7 17h6" stroke="#1a73e8" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    <div class="header-text">
+      <h1>Calendar Groups</h1>
+      <p>Organize your calendars</p>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-title">Your Groups</div>
+    <div id="group-list"></div>
+    <button class="create-btn" id="open-gcal">Open Google Calendar to manage groups</button>
+  </div>
+  <div class="footer">Groups are managed directly in the Google Calendar sidebar.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
