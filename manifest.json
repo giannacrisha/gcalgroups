@@ -3,7 +3,7 @@
   "name": "Google Calendar Groups",
   "version": "1.0",
   "description": "Group your Google Calendar calendars and toggle visibility by group.",
-  "permissions": ["storage", "scripting"],
+  "permissions": ["storage"],
   "host_permissions": ["https://calendar.google.com/*"],
   "content_scripts": [
     {
